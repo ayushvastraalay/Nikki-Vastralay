@@ -3,78 +3,212 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover elegant fashion at Nikki Vastralay, Kathitand, Ratu, Ranchi.">
-  <title>Nikki Vastralay | Timeless Elegance</title>
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="Discover fashion for every occasion at Nikki Vastralay, Kathitand, Ratu, Ranchi. Explore men's, women's and kids' collections.">
+  <title>Nikki Vastralay | Fashion for Every Story</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topline">A thoughtful edit of style, elegance & everyday fashion</div>
+
+  <div class="topbar">
+    <span>STYLE · ELEGANCE · YOU</span>
+    <span>VISIT US AT KATHITAND, RATU, RANCHI</span>
+  </div>
+
   <header class="header">
-    <a class="brand" href="#home"><span class="brand-mark">N</span><span>NIKKI <small>VASTRALAY</small></span></a>
-    <nav id="nav">
-      <a href="#home">Home</a><a href="#collections">Collections</a><a href="#story">Our Story</a><a href="#visit">Visit Us</a>
+    <a class="logo" href="#home">
+      <span class="logo-icon">N</span>
+      <span class="logo-text">NIKKI <b>VASTRALAY</b><small>THE ART OF DRESSING WELL</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="navigation">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="header-cta" href="tel:+918540000088">Call the Store <span>↗</span></a>
-    <button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+
+    <a class="header-button" href="https://wa.me/918540000088" target="_blank" rel="noopener">Let's Connect ↗</a>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">THE ART OF DRESSING WELL</p>
-        <h1>Elegance that<br><em>feels like you.</em></h1>
-        <p class="intro">Discover thoughtfully chosen styles for every moment — from everyday favourites to the occasions worth remembering.</p>
-        <a class="dark-button" href="#collections">EXPLORE COLLECTIONS <span>→</span></a>
-        <div class="hero-note"><span class="line"></span> STYLE • COMFORT • CONFIDENCE</div>
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">DISCOVER YOUR SIGNATURE STYLE</p>
+        <h1>Fashion that<br><em>feels like you.</em></h1>
+        <p class="hero-description">
+          Har mauke ke liye ek naya andaaz. Explore fashion for you
+          and your family at Nikki Vastralay.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="button button-cream" href="#collections">Explore Collections <span>↗</span></a>
+          <a class="hero-link" href="#contact">Discover Our Store ↓</a>
+        </div>
       </div>
-      <div class="hero-image">
-        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1300&q=85" alt="Elegant Indian ethnic fashion">
-        <div class="image-caption">A LITTLE MORE YOU, IN EVERY LOOK.</div>
-      </div>
-      <div class="hero-index">01 / NIKKI VASTRALAY</div>
+
+      <div class="hero-bottom">NIKKI VASTRALAY <span>—</span> KATHITAND, RANCHI</div>
     </section>
 
-    <section class="intro-strip">
-      <span>CURATED FOR YOUR EVERYDAY</span>
-      <p>Good style is not about being noticed. It is about being remembered.</p>
-      <span>RATU · RANCHI</span>
+    <section class="welcome section-padding">
+      <div class="welcome-label">
+        <p class="eyebrow">WELCOME TO NIKKI VASTRALAY</p>
+        <span class="small-line"></span>
+      </div>
+
+      <div class="welcome-content">
+        <h2>Dress beautifully.<br><em>Feel confident.</em></h2>
+        <p>
+          Aapki personality, aapka andaaz aur aapki pasand — har cheez khaas hai.
+          Nikki Vastralay mein aapko milta hai fashion ko explore karne ka ek
+          welcoming experience. Apne aur apne parivaar ke liye pasand ke kapde
+          chuniye aur har din ko banaiye thoda aur khaas.
+        </p>
+      </div>
     </section>
 
-    <section class="collections section" id="collections">
-      <div class="section-head">
-        <div><p class="eyebrow">FIND YOUR EXPRESSION</p><h2>Explore our <em>collections</em></h2></div>
-        <p class="section-desc">A collection for every mood, every celebration and every version of you.</p>
+    <section class="collections section-padding" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THOUGHTFULLY CURATED</p>
+          <h2>Explore our <em>collections.</em></h2>
+        </div>
+        <p class="heading-note">Style for every age.<br>Fashion for every occasion.</p>
       </div>
+
       <div class="collection-grid">
-        <a class="collection-card tall" href="tel:+918540000088">
-          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=85" alt="Women's fashion">
-          <span class="card-no">01</span><span class="card-label">WOMEN <b>Discover ↗</b></span>
+        <a href="#contact" class="collection-card women">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1200&q=85" alt="Women's ethnic fashion" loading="lazy">
+          <span class="collection-number">01 / WOMEN</span>
+          <span class="collection-title">Women <small>Explore Collection ↗</small></span>
         </a>
-        <a class="collection-card" href="tel:+918540000088">
-          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=900&q=85" alt="Men's fashion">
-          <span class="card-no">02</span><span class="card-label">MEN <b>Discover ↗</b></span>
+
+        <a href="#contact" class="collection-card men">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85" alt="Men's fashion" loading="lazy">
+          <span class="collection-number">02 / MEN</span>
+          <span class="collection-title">Men <small>Explore Collection ↗</small></span>
         </a>
-        <a class="collection-card" href="tel:+918540000088">
-          <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=85" alt="Kids fashion">
-          <span class="card-no">03</span><span class="card-label">KIDS <b>Discover ↗</b></span>
+
+        <a href="#contact" class="collection-card kids">
+          <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1000&q=85" alt="Kids fashion" loading="lazy">
+          <span class="collection-number">03 / KIDS</span>
+          <span class="collection-title">Kids <small>Explore Collection ↗</small></span>
+        </a>
+      </div>
+
+      <p class="collection-note">Visit our store to explore the available styles, designs and sizes.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=1400&q=85" alt="Fashion boutique clothing collection" loading="lazy">
+        <div class="about-seal">N<br><small>V</small></div>
+      </div>
+
+      <div class="about-content">
+        <p class="eyebrow">MORE THAN JUST FASHION</p>
+        <h2>A place for<br><em>your style story.</em></h2>
+
+        <p>
+          Nikki Vastralay mein hum maante hain ki har kisi ka apna ek unique
+          style hota hai. Isi liye hamara focus hai aapko ek aisi jagah dena
+          jahan aap apni pasand aur zaroorat ke hisaab se kapde explore kar saken.
+        </p>
+
+        <p>
+          Everyday wear se lekar special occasions tak, apne aur apne family
+          ke liye fashion choices dekhne ke liye hamare store par aaiye.
+        </p>
+
+        <p class="about-location">Your style journey begins here — Kathitand, Ratu.</p>
+        <a href="#contact" class="underlined-link">GET DIRECTIONS <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact section-padding" id="contact">
+      <div class="contact-intro">
+        <p class="eyebrow">WE LOOK FORWARD TO WELCOMING YOU</p>
+        <h2>Come visit.<br><em>Find your style.</em></h2>
+        <p>
+          Hamare store par aaiye, collection explore kijiye aur apni pasand
+          ka fashion chuniye. Kisi bhi enquiry ke liye humse contact karein.
+        </p>
+      </div>
+
+      <div class="contact-information">
+        <div class="info-row">
+          <span>OUR LOCATION</span>
+          <p>Nikki Vastralay<br>Kathitand, Ratu, Ranchi<br>Jharkhand, India</p>
+        </div>
+
+        <div class="info-row">
+          <span>PHONE NUMBER</span>
+          <p><a href="tel:+918540000088">+91 85400 00088</a></p>
+        </div>
+
+        <div class="info-row">
+          <span>STORE ENQUIRIES</span>
+          <p>Need help or want to know more?<br>Connect with us directly.</p>
+        </div>
+
+        <div class="contact-buttons">
+          <a class="button button-brown" href="https://wa.me/918540000088" target="_blank" rel="noopener">WhatsApp Us ↗</a>
+          <a class="button button-outline" href="tel:+918540000088">Call the Store ↗</a>
+        </div>
+
+        <a class="map-link" href="https://maps.app.goo.gl/UHTpeBrvqqXjBfPg6" target="_blank" rel="noopener">
+          FIND US ON GOOGLE MAPS ↗
         </a>
       </div>
     </section>
 
-    <section class="story" id="story">
-      <div class="story-photo"><img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1100&q=85" alt="Textile and clothing details"></div>
-      <div class="story-copy"><p class="eyebrow">MORE THAN WHAT YOU WEAR</p><h2>Style is personal.<br><em>Make it yours.</em></h2><p>At Nikki Vastralay, we believe the right outfit brings comfort, confidence and a little extra joy. Visit us and explore styles chosen for life's everyday moments and special occasions.</p><a class="text-link" href="#visit">GET TO KNOW US <span>→</span></a></div>
-    </section>
-
-    <section class="visit section" id="visit">
-      <div class="visit-left"><p class="eyebrow">COME SAY HELLO</p><h2>Your next favourite<br><em>look awaits.</em></h2><p>We would love to welcome you in-store. Explore the collection in person and find a style that feels just right.</p><div class="visit-actions"><a class="dark-button" href="https://maps.app.goo.gl/UHTpeBrvqqXjBfPg6" target="_blank" rel="noopener">GET DIRECTIONS ↗</a><a class="outline-button" href="tel:+918540000088">CALL NOW</a></div></div>
-      <div class="visit-details"><div><small>VISIT OUR STORE</small><p>Kathitand, Ratu,<br>Ranchi, Jharkhand, India</p></div><div><small>CALL US</small><p><a href="tel:+918540000088">+91 85400 00088</a></p></div><div><small>CONNECT ON WHATSAPP</small><p><a href="https://wa.me/918540000088" target="_blank" rel="noopener">Chat with us ↗</a></p></div></div>
+    <section class="closing">
+      <p class="eyebrow">YOUR STYLE. YOUR STORY.</p>
+      <h2>Make every day<br><em>an occasion.</em></h2>
+      <a href="https://maps.app.goo.gl/UHTpeBrvqqXjBfPg6" target="_blank" rel="noopener" class="button button-cream">Visit Nikki Vastralay ↗</a>
     </section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NIKKI <small>VASTRALAY</small></span></a><span>TIMELESS STYLE. EVERYDAY ELEGANCE.</span><span>© 2026 NIKKI VASTRALAY</span></footer>
+  <footer class="footer">
+    <a href="#home" class="footer-logo">NIKKI <b>VASTRALAY</b></a>
+    <p>Kathitand, Ratu, Ranchi · Jharkhand</p>
+    <div class="footer-links">
+      <a href="https://wa.me/918540000088" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="tel:+918540000088">Call</a>
+      <a href="#home">Back to Top ↑</a>
+    </div>
+    <small>© <span id="year"></span> Nikki Vastralay. All rights reserved.</small>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".navigation");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+      menuButton.textContent = isOpen ? "×" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
